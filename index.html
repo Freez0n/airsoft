@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Страйкбольный клуб "Пострел"</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="brand-container">
+            <img src="img/logo.png" alt="Логотип Пострел" class="main-logo">
+            <h1 class="hero-title outline-text">ПОСТРЕЛ</h1>
+        </div>
+        <p class="hero-subtitle outline-text">Страйкбол недалеко(честно). Несколько локаций на выбор,<br> интересные игровые сценарии, полное сопровождение игр.</p>
+        <a href="#booking" class="btn">Забронировать игру</a>
+    </header>
+
+    <section id="about" class="reveal">
+        <h2 class="section-title outline-text">Где мы находимся?</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="img/poligon1.jpg" alt="Полигон Завод">
+                <div class="card-content glass-effect">
+                    <h3 class="outline-text">Полигон "Промзона"</h3>
+                    <p class="outline-text">Заброшенный завод с обширной площадью. Идеально для CQB (ближнего боя), стратегических маневров.</p>
+                    <p class="outline-text"><strong>Адрес:</strong> поселок Малые Ебеня</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="img/poligon2.png" alt="Полигон Лес">
+                <div class="card-content glass-effect">
+                    <h3 class="outline-text">База "Заповедник"</h3>
+                    <p class="outline-text">Лесной массив с укрепленными точками, окопами и вышками. Для масштабных сражений и засад.</p>
+                    <p class="outline-text"><strong>Адрес:</strong> рядом с поселком Большие Ебеня</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="rent" class="reveal">
+        <h2 class="section-title outline-text">Аренда снаряжения</h2>
+        <div class="price-list glass-effect">
+            <div class="price-item">
+                <span class="outline-text">Полная аренда снаряжения (Привод с бункерным магазином, защитная маска, очки, плитник, камуфляж, 1000 шаров, билет)</span>
+                <span class="highlight outline-text">2000 ₽</span>
+            </div>
+            <div class="price-item">
+                <span class="outline-text">Аренда привода (на базе АК или AR + 1000 шаров с бункерным магазином)</span>
+                <span class="highlight outline-text">800 ₽</span>
+            </div>
+            <div class="price-item">
+                <span class="outline-text">Защитная маска, очки, плитник, камуфляж</span>
+                <span class="highlight outline-text">150 ₽ по отдельности</span>
+            </div>
+            <div class="price-item">
+                <span class="outline-text">Билет для участия в игре (оплачивается на месте)</span>
+                <span class="highlight outline-text">600 ₽</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="reveal">
+        <h2 class="section-title outline-text">Фото с наших игр</h2>
+        <div class="gallery-grid glass-effect" style="padding: 20px;">
+            <img src="img/1.jpg" class="gallery-item" alt="Фото 1" data-index="0">
+            <img src="img/2.png" class="gallery-item" alt="Фото 2" data-index="1">
+            <img src="img/3.jpg" class="gallery-item" alt="Фото 3" data-index="2">
+            <img src="img/4.jpg" class="gallery-item" alt="Фото 4" data-index="3">
+            <img src="img/5.jpg" class="gallery-item" alt="Фото 5" data-index="4">
+            <img src="img/6.png" class="gallery-item" alt="Фото 6" data-index="5">
+            <img src="img/7.jpg" class="gallery-item" alt="Фото 7" data-index="6">
+            <img src="img/8.jpg" class="gallery-item" alt="Фото 8" data-index="7">
+            <img src="img/9.jpg" class="gallery-item" alt="Фото 9" data-index="8">
+            <img src="img/10.jpg" class="gallery-item" alt="Фото 10" data-index="9">
+        </div>
+    </section>
+    <section id="booking" class="reveal">
+        <h2 class="section-title outline-text">Связаться с нами</h2>
+        <div class="contact-container glass-effect">
+            <div class="contact-info">
+                <h3 class="outline-text">Готов к бою?</h3>
+                <p class="outline-text">Оставьте заявку на бронирование снаряжения или полигона. Наш инструктор свяжется с вами.</p>
+                <br>
+                <p class="outline-text">📞 Телефон: <strong>+7 (999) 000-00-00</strong></p>
+                <p class="outline-text">📧 Email: <strong>info@postrel-club.ru</strong></p>
+                <p class="outline-text">💬 Telegram: <strong>@postrel_admin</strong></p>
+            </div>
+            <form id="contactForm">
+                <input type="text" placeholder="Ваше имя" required>
+                <input type="tel" placeholder="Номер телефона" required>
+                <textarea rows="5" placeholder="Что вы хотите арендовать? (Дата, кол-во человек, снаряжение)"></textarea>
+                <button type="submit" class="btn">Отправить заявку</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p class="outline-text">&copy; 2025 Страйкбольный клуб "Пострел". Отвечаем с 10:00 до 22:00.</p>
+    </footer>
+
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <span class="lightbox-arrow left">&#10094;</span>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="Увеличенное фото">
+        </div>
+        <span class="lightbox-arrow right">&#10095;</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
